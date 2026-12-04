@@ -1,0 +1,74 @@
+
+> casc-nadinet@0.1.0 test
+> node --test tests/*.test.mjs
+
+TAP version 13
+# Subtest: fixture clusters 5+2 and unmapped 1
+ok 1 - fixture clusters 5+2 and unmapped 1
+  ---
+  duration_ms: 2.603152
+  type: 'test'
+  ...
+# Subtest: non transitive clustering
+ok 2 - non transitive clustering
+  ---
+  duration_ms: 0.229697
+  type: 'test'
+  ...
+# Subtest: duplicate IDs not counted
+ok 3 - duplicate IDs not counted
+  ---
+  duration_ms: 0.24398
+  type: 'test'
+  ...
+# Subtest: malformed time held for review
+ok 4 - malformed time held for review
+  ---
+  duration_ms: 0.140713
+  type: 'test'
+  ...
+# Subtest: invalid window rejected
+ok 5 - invalid window rejected
+  ---
+  duration_ms: 0.122355
+  type: 'test'
+  ...
+# Subtest: CSV quoted comma and escaped quotes round trip
+ok 6 - CSV quoted comma and escaped quotes round trip
+  ---
+  duration_ms: 1.71035
+  type: 'test'
+  ...
+# Subtest: CSV header and shape invalid rejected
+ok 7 - CSV header and shape invalid rejected
+  ---
+  duration_ms: 0.436982
+  type: 'test'
+  ...
+# Subtest: CSV formula escaped
+ok 8 - CSV formula escaped
+  ---
+  duration_ms: 0.453627
+  type: 'test'
+  ...
+# Subtest: Gemini disabled and arbitrary payload refused
+ok 9 - Gemini disabled and arbitrary payload refused
+  ---
+  duration_ms: 0.789576
+  type: 'test'
+  ...
+# Subtest: Gemini mock success and provider error
+ok 10 - Gemini mock success and provider error
+  ---
+  duration_ms: 1.773556
+  type: 'test'
+  ...
+1..10
+# tests 10
+# suites 0
+# pass 10
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 87.357339

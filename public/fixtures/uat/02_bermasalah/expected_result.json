@@ -1,0 +1,11 @@
+{
+  "valid": true,
+  "total": 8,
+  "groups": 2,
+  "group_sizes": [
+    5,
+    2
+  ],
+  "unmapped": 1,
+  "invalid": 0
+}

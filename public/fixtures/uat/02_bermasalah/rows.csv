@@ -1,0 +1,9 @@
+report_id,reported_at,area,network_point_id,symptom
+ND-02-01,2026-12-04T09:00:00+07:00,Area simulasi,ODP-SIM-C,Koneksi putus
+ND-02-02,2026-12-04T09:02:00+07:00,Area simulasi,ODP-SIM-C,Koneksi putus
+ND-02-03,2026-12-04T09:04:00+07:00,Area simulasi,ODP-SIM-C,Koneksi putus
+ND-02-04,2026-12-04T09:07:00+07:00,Area simulasi,ODP-SIM-C,Koneksi putus
+ND-02-05,2026-12-04T09:10:00+07:00,Area simulasi,ODP-SIM-C,Koneksi putus
+ND-02-06,2026-12-04T09:05:00+07:00,Area simulasi,ODP-SIM-D,Koneksi putus
+ND-02-07,2026-12-04T09:12:00+07:00,Area simulasi,ODP-SIM-D,Koneksi putus
+ND-02-08,2026-12-04T09:08:00+07:00,Area simulasi,,Koneksi putus
